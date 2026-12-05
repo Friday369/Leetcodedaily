@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Friday369/Leetcodedaily/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Friday369/Leetcodedaily/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Friday369/Leetcodedaily/tree/master/0189-rotate-array) |
+| [0412-fizz-buzz](https://github.com/Friday369/Leetcodedaily/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/Friday369/Leetcodedaily/tree/master/0523-continuous-subarray-sum) |
 ## Recursion
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Friday369/Leetcodedaily/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Friday369/Leetcodedaily/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Friday369/Leetcodedaily/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/Friday369/Leetcodedaily/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Friday369/Leetcodedaily/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Friday369/Leetcodedaily/tree/master/0567-permutation-in-string) |
 ## Sliding Window
@@ -282,4 +284,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1789-primary-department-for-each-employee](https://github.com/Friday369/Leetcodedaily/tree/master/1789-primary-department-for-each-employee) |
 | [1934-confirmation-rate](https://github.com/Friday369/Leetcodedaily/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Friday369/Leetcodedaily/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Friday369/Leetcodedaily/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
