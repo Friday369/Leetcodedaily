@@ -1,24 +1,18 @@
-# Write your MySQL query statement below
-SELECT product_id, 10 AS price
+SELECT product_id,new_price AS price
 FROM Products
-WHERE product_id NOT IN (
-    SELECT product_id
-    FROM Products
-    WHERE change_date <= '2019-08-16'
-)
+WHERE (product_id,change_date) IN
+(SELECT product_id,MAX(change_date)
+FROM Products
+WHERE change_date<='2019-08-16'
+GROUP By product_id)
 
 UNION
 
-SELECT product_id, new_price AS price
-FROM (
-    SELECT
-        product_id,
-        new_price,
-        ROW_NUMBER() OVER (
-            PARTITION BY product_id
-            ORDER BY change_date DESC
-        ) AS rn
-    FROM Products
-    WHERE change_date <= '2019-08-16'
-) AS temp
-WHERE rn = 1;
+SELECT product_id,10 AS price
+FROM Products
+WHERE(product_id) NOT IN
+(SELECT product_id
+FROM Products
+WHERE change_date<='2019-08-16'
+)
+
