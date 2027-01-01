@@ -1,11 +1,12 @@
+
 class Solution(object):
     def majorityElement(self, nums):
-        num1 = num2 = None
-        count1 = count2 = 0
+        count1 = 0
+        count2 = 0
+        num1 = None
+        num2 = None
 
-        # First pass: Find candidates
         for num in nums:
-
             if num == num1:
                 count1 += 1
 
@@ -24,14 +25,12 @@ class Solution(object):
                 count1 -= 1
                 count2 -= 1
 
-        # Second pass: Verify candidates
-        ans = []
-        n = len(nums)
+        output = []
 
-        if nums.count(num1) > n // 3:
-            ans.append(num1)
+        if nums.count(num1) > len(nums)//3:
+            output.append(num1)
 
-        if num2 != num1 and nums.count(num2) > n // 3:
-            ans.append(num2)
+        if nums.count(num2) > len(nums)//3 and num1 != num2:
+            output.append(num2)
 
-        return ans
+        return output
