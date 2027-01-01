@@ -7,5 +7,8 @@ class Solution(object):
             current = max(nums[i], current + nums[i])
 
             maximum = max(maximum, current)
+            if current<0:
+                current=0
+
 
         return maximum
